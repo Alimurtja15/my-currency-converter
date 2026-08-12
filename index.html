@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currency converter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ <div class="container">
+
+    <input type="number" id="amount" placeholder="Enter amount">
+
+    <select id="fromCurrency">
+        <option value="USD">USD - US Dollar</option>
+        <option value="INR">INR - Indian Rupee</option>
+        <option value="EUR">EUR - Euro</option>
+        <option value="GBP">GBP - British Pound</option>
+        <option value="AED">AED - UAE Dirham 🇦🇪</option>
+        <option value="SAR">SAR - Saudi Riyal 🇸🇦</option>
+        <option value="QAR">QAR - Qatari Riyal 🇶🇦</option>
+        <option value="KWD">KWD - Kuwaiti Dinar 🇰🇼</option>
+        <option value="BHD">BHD - Bahraini Dinar 🇧🇭</option>
+        <option value="OMR">OMR - Omani Rial 🇴🇲</option>
+        <option value="JPY">JPY - Japanese Yen</option>
+        <option value="CAD">CAD - Canadian Dollar</option>
+        <option value="AUD">AUD - Australian Dollar</option>
+        <option value="CHF">CHF - Swiss Franc</option>
+        <option value="CNY">CNY - Chinese Yuan</option>
+    </select>
+
+    <select id="toCurrency">
+        <option value="INR">INR - Indian Rupee</option>
+        <option value="EUR">EUR - Euro</option>
+        <option value="GBP">GBP - British Pound</option>
+        <option value="USD">USD - US Dollar</option>
+        <option value="AED">AED - UAE Dirham 🇦🇪</option>
+        <option value="SAR">SAR - Saudi Riyal 🇸🇦</option>
+        <option value="QAR">QAR - Qatari Riyal 🇶🇦</option>
+        <option value="KWD">KWD - Kuwaiti Dinar 🇰🇼</option>
+        <option value="BHD">BHD - Bahraini Dinar 🇧🇭</option>
+        <option value="OMR">OMR - Omani Rial 🇴🇲</option>
+        <option value="JPY">JPY - Japanese Yen</option>
+        <option value="CAD">CAD - Canadian Dollar</option>
+        <option value="AUD">AUD - Australian Dollar</option>
+        <option value="CHF">CHF - Swiss Franc</option>
+        <option value="CNY">CNY - Chinese Yuan</option>
+        
+    </select>
+    <button id="convertBtn">Convert</button>
+    <p id="result"> 00.00</p>
+
+    
+ </div>
+<script src="app.js"></script>
+</body>
+</html>
